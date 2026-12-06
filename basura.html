@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Propuesta familiar: la basura afuera</title>
+<style>
+:root{--bg:#e9f0e4;--ink:#16311f;--muted:#4a6352;--card:#fff;--accent:#1f7a3d;--warn:#f2b632;--line:#c9d8c2;--bad:#c23b25;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#13211a;--ink:#e8f3e6;--muted:#a3baa8;--card:#1c2f24;--accent:#5fcf86;--line:#2e4636;--bad:#ff8a73}}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;line-height:1.6}
+main{max-width:34rem;margin:0 auto;padding:2rem 1.25rem 3rem}
+.tag{display:inline-block;background:var(--warn);color:#2b2000;font-weight:700;padding:.35rem .8rem;border-radius:.4rem;transform:rotate(-2deg);font-size:.95rem}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2rem,8vw,2.9rem);line-height:1.1;margin:1.2rem 0 .8rem}
+h2{font-family:Georgia,serif;font-size:1.5rem;margin:2.2rem 0 .8rem}
+.lead{font-size:1.1rem;color:var(--muted);margin:0 0 1.5rem}
+.rules{list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+.rules li{background:var(--card);border-left:6px solid var(--accent);padding:.9rem 1rem;border-radius:.3rem}
+.rules strong{display:block}
+.rules span{color:var(--muted)}
+.days{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.days li{background:var(--card);border-radius:.4rem;padding:.8rem 1rem;display:grid;grid-template-columns:5.5rem 1fr;gap:.8rem}
+.days b{color:var(--accent)}
+.days li.bad b{color:var(--bad)}
+.box{background:var(--card);border:2px solid var(--warn);border-radius:.5rem;padding:1rem 1.1rem}
+.box p{margin:.5rem 0}
+figure{margin:1.5rem 0;background:var(--card);border-radius:.5rem;overflow:hidden}
+figure svg{display:block;width:100%;height:auto}
+figcaption{padding:.7rem 1rem;color:var(--muted);font-size:.92rem}
+.history p{margin:.7rem 0}
+.quote{border-left:5px solid var(--bad);padding:.4rem 1rem;margin:1rem 0;font-family:Georgia,serif;font-size:1.15rem}
+.check{display:flex;gap:.8rem;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:.5rem;padding:.8rem 1rem;margin-bottom:.6rem;font-size:1.05rem}
+.check input{width:1.4rem;height:1.4rem;accent-color:var(--accent);flex:none}
+.check label{flex:1;cursor:pointer}
+.check:has(input:checked){border-color:var(--accent)}
+#msg{margin-top:1rem;padding:1rem;border-radius:.5rem;background:var(--accent);color:#fff;font-weight:700;text-align:center;display:none}
+@media (prefers-color-scheme:dark){#msg{color:#0d1a12}}
+footer{margin-top:2.5rem;color:var(--muted);font-size:.95rem;text-align:center}
+:focus-visible{outline:3px solid var(--warn);outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+  <span class="tag">Una propuesta para la familia</span>
+  <h1>¿Y si empezamos a sacar la basura afuera, entre todos?</h1>
+  <p class="lead">Familia, quiero proponerles algo sencillo: que la basura no se quede dentro de casa y que cada uno se encargue de sacarla. Lo que sigue es lo que propongo y las razones. Léanlo con calma y díganme qué les parece.</p>
+
+  <h2>Lo que propongo</h2>
+  <ul class="rules">
+    <li><strong>Si la bolsa está llena, sale.</strong><span>Sin dejarla para después.</span></li>
+    <li><strong>Bolsa bien cerrada.</strong><span>Con nudo, para que no se riegue.</span></li>
+    <li><strong>Quien la saca, pone la bolsa nueva.</strong><span>Así el bote nunca queda vacío de bolsa.</span></li>
+    <li><strong>Directo al contenedor o a la calle.</strong><span>Que no quede en la puerta ni en el patio.</span></li>
+  </ul>
+
+  <h2>¿Cuántos días puede estar la basura en la bolsa?</h2>
+  <ul class="days">
+    <li><b>Día 1</b><span>Todavía está bien. Mejor sacarla pronto.</span></li>
+    <li><b>Día 2</b><span>Empieza el mal olor y llegan las primeras moscas.</span></li>
+    <li class="bad"><b>Día 3</b><span>Olor fuerte. Las moscas ponen huevos en la bolsa.</span></li>
+    <li class="bad"><b>Días 4 a 5</b><span>Nacen los gusanos y salen líquidos de la basura.</span></li>
+    <li class="bad"><b>Más de 5 días</b><span>Llegan cucarachas y ratas, y la bolsa se rompe sola.</span></li>
+  </ul>
+
+  <h2>Qué pasa si la dejamos mucho tiempo</h2>
+  <div class="box">
+    <p><strong>Los perros la rompen.</strong> Huelen la comida, rasgan la bolsa y riegan todo por el piso.</p>
+    <p><strong>Se llena de gusanos.</strong> La basura regada y con moscas se llena de gusanos, y limpiarla cuesta mucho más.</p>
+    <p><strong>Es un riesgo para la salud.</strong> Moscas, gusanos y ratas pueden traer enfermedades a toda la casa.</p>
+    <p><strong>Compromete la vida de otros seres vivos.</strong> En esos lugares también viven perros, gatos, aves e insectos. Se comen el plástico y los restos, se enferman, se atoran o se intoxican. También están las plantas y las personas que pasan por ahí cada día.</p>
+  </div>
+
+  <figure>
+    <svg viewBox="0 0 400 230" role="img" aria-label="Ilustración: una pila de bolsas de basura con una rata, moscas y una corona caída">
+      <rect width="400" height="230" fill="#d9c9a3"/>
+      <rect y="170" width="400" height="60" fill="#8a7550"/>
+      <rect x="20" y="60" width="70" height="110" fill="#a8946a"/><rect x="100" y="40" width="60" height="130" fill="#b7a478"/>
+      <rect x="290" y="50" width="80" height="120" fill="#a8946a"/>
+      <rect x="35" y="85" width="14" height="20" fill="#5b4a2e"/><rect x="62" y="85" width="14" height="20" fill="#5b4a2e"/>
+      <rect x="120" y="70" width="14" height="20" fill="#5b4a2e"/><rect x="310" y="80" width="14" height="20" fill="#5b4a2e"/><rect x="340" y="80" width="14" height="20" fill="#5b4a2e"/>
+      <ellipse cx="175" cy="168" rx="90" ry="12" fill="#00000030"/>
+      <path d="M95 170c-5-45 30-70 60-60 15-25 55-25 70 5 30-5 55 25 45 55z" fill="#2b3a2f"/>
+      <path d="M130 120c8 10 8 30 2 50M180 105c6 14 5 40-2 65M215 125c8 12 10 28 4 45" stroke="#1b261f" stroke-width="3" fill="none"/>
+      <ellipse cx="270" cy="162" rx="22" ry="11" fill="#6b6258"/>
+      <circle cx="288" cy="156" r="7" fill="#6b6258"/><circle cx="293" cy="154" r="1.8" fill="#f4e36d"/>
+      <path d="M248 164c-20 2-28 10-40 4" stroke="#6b6258" stroke-width="3" fill="none"/>
+      <g fill="#222"><circle cx="150" cy="80" r="3"/><circle cx="165" cy="68" r="3"/><circle cx="195" cy="85" r="3"/><circle cx="220" cy="70" r="3"/><circle cx="240" cy="95" r="3"/></g>
+      <g transform="translate(330 185) rotate(-18)"><path d="M0 0l6-24 10 14 10-18 10 18 10-14 6 24z" fill="#e0a82a" stroke="#8a6410" stroke-width="2"/><rect y="0" width="52" height="7" fill="#c98f1b"/></g>
+    </svg>
+    <figcaption>Ilustración creada por Claude para esta propuesta: la basura acumulada atrae ratas y moscas, y una corona caída en medio de todo.</figcaption>
+  </figure>
+
+  <h2>Una reflexión de la historia</h2>
+  <div class="history">
+    <p>Entre 1347 y 1351, la peste negra arrasó Europa y mató a millones de personas, según las estimaciones entre un tercio y la mitad de la población. En las ciudades medievales la basura y la suciedad se amontonaban en las calles. Eso alimentaba a las ratas, y las pulgas de esas ratas transmitían la enfermedad.</p>
+    <p>La peste no respetó a nadie. En 1350, el rey Alfonso XI de Castilla murió de peste durante el asedio de Gibraltar. Fue el único rey europeo en el trono que murió por esa epidemia.</p>
+    <div class="quote">Si ni un rey se salvó, ¿cómo vamos a creer que una bolsa de basura olvidada no importa?</div>
+    <p>Hoy tenemos servicios de recolección y medicinas que antes no existían. Pero la regla sigue igual: la basura acumulada atrae plagas, y las plagas traen enfermedades. Cuidar esto es cuidar a la familia.</p>
+  </div>
+
+  <h2>¿Aceptan la propuesta?</h2>
+  <p style="margin-top:0;color:var(--muted)">Marquen su nombre si están de acuerdo en turnarse para sacar la basura.</p>
+  <div id="list"></div>
+  <div id="msg">¡Propuesta aprobada! Gracias, familia.</div>
+
+  <footer>Gracias por escuchar. Entre todos es más fácil.</footer>
+</main>
+<script>
+(function(){
+  var names=["Mariela","Iván","Yo"];
+  var list=document.getElementById("list"),msg=document.getElementById("msg");
+  names.forEach(function(n,i){
+    var row=document.createElement("div");row.className="check";
+    row.innerHTML='<input type="checkbox" id="c'+i+'"><label for="c'+i+'">'+n+': acepto sacar la basura</label>';
+    list.appendChild(row);
+  });
+  list.addEventListener("change",function(){
+    var b=list.querySelectorAll("input");
+    msg.style.display=Array.prototype.every.call(b,function(x){return x.checked})?"block":"none";
+  });
+})();
+</script>
+</body>
+</html>
